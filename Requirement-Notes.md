@@ -1,18 +1,18 @@
-#Requirements Notes
+# Requirements Notes
 
-#General Requirement Statement Notes
+# General Requirement Statement Notes
 
 ## Product and Process Requirements
  The difference between the two requirements is that a product requirement is a need or constraint on the software to be developed. While a process requirement is a constraint on the development of the software.
 ###Functional and Non-Functional Requirements
 The difference between the requirements is that a functional requirement describes the functions that a software or system executes, and focuses on capabilities or through testing "what does it do?". while a Non-Functional( also known as Quality) are the ones to act as constraints to the solution, they are also considered as (quality or performance).
 ##Requirements Construct
-A requirement is a statement that expresses the client's needs, conditions and applied constraints.
+A requirement is a statement that expresses the client's needs, conditions, and applied constraints.
 	A well-informed requirement requires one or more of the following:
 		-the product shall meet current standards or the product w/ in the system should solve a problem, achieve an objective or address the client's concern.
 * It's qualified by measurable conditions
 * it's bounded by constraints, (achievable tasks)
-* the product should perform the given tasks provided by the stakeholder or functionality of the system, (not in terms of the capability of the user, client, or operators)
+* The product should perform the given tasks provided by the stakeholder or functionality of the system, (not in terms of the capability of the user, client, or operators)
 * it can be verfied(how the product function within the system )
 
 In writing a requirement it needs:
@@ -60,9 +60,9 @@ In terms of writing, requirements avoid broad and vague terms or wording. if usi
 ##Requirement Attributes
 To support requirements analysis, detailed requirements should have defined/descriptive attributes to identify requirements and to also understand and manage the requirements. 
 
-* Identification: For requirements, each one should be uniquely identified ( e.g nametags, mnemonic etc.) (reflects the relationship/ or can be separate from identification)
+* Identification: For requirements, each one should be uniquely identified ( e.g nametags, mnemonic, etc.) (reflects the relationship/ or can be separate from identification)
 * Version Number: (indication of the version of the requirement). This is to make sure the correct version of the requirement is being implemented to prevent risks or any problems.
-* Owner: the person that maintains the requirement and has a say in the requirements, approves changes and reports the status of the requirement.
+* Owner: the person that maintains the requirement and has a say in the requirements, approves changes, and reports the status of the requirement.
 * Stakeholder Priority: The priority of each requirement should be identified. (rate it from High, Medium, or Low in terms of priority) Prioritization just indicates what requirements are candidates for alternative means to achieve the goal.
 * Risk: a risk value is assigned to each requirement based on risk factors...They include:
 * > * 			-characteristics
@@ -75,11 +75,11 @@ To support requirements analysis, detailed requirements should have defined/desc
 * Type: Using types to provide attributes to different requirements it's easier to identify and categorize.
 * Functional/Performance: Functional requirements describe the system and its elements functions or tasks it has to perform and performance is a type of attribute.
 * Interface: Interface requirements are the definition of how the system will interact with the external (system/interface) or how the system elements w/in the system including human elements (internal interface). External interface requirements state characteristics required of the system, or software outside its environment.
-* Process Requirements: They represent the stakeholders or users and these requirements are based off the contract or statement of work.
+* Process Requirements: They represent the stakeholders or users and these requirements are based on the contract or statement of work.
 * Quality: (characteristics/features not pertaining to the system's function) in requirements. they should be included before initiating the requirements activities.
-* Usability: Provide the basis for the design and evaluation of systems to meet the user needs. Usability/Quality-in-Use requirements
-* are developed in conjunction with or apart of the overall requirements specification of a system.
-* Human Factor Requirements: The requirements focused on the itneraction with human users in terms of performance, safety, effectivieness, efficiency, reliability, satisfaction(etc).
+* Usability: Provide the basis for the design and evaluation of systems to meet user needs. Usability/Quality-in-Use requirements
+* are developed in conjunction with or a part of the overall requirements specification of a system.
+* Human Factor Requirements: The requirements focused on the interaction with human users in terms of performance, safety, effectiveness, efficiency, reliability, satisfaction(etc).
 
 
 
