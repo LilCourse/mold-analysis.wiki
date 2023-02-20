@@ -16,19 +16,19 @@ A requirement is a statement that expresses the client's needs, conditions, and 
 * it can be verfied(how the product function within the system )
 
 In writing a requirement it needs:
-	- Condition
-	- Subject ->(System software etc) 
-	- Action ->( What shall be done)
-	- Object-> (How does the action impact the object)
-	- Constraint with the system
+	> * - Condition
+> * 	- Subject ->(System software etc) 
+> * 	- Action ->( What shall be done)
+> * 	- Object-> (How does the action impact the object)
+> * 	- Constraint with the system
 	
 Constraints can generalize to these factors in requirements (Examples):
-	-The interface existed (i.e tools, or content) that can't be changed. 
-	- Physical Size limit
-	-laws of a particular country
-	-pre-existing technology platforms
-	-maintenence constraints 
-	-user/operators capabilities and limitation
+	> * -The interface existed (i.e tools, or content) that can't be changed. 
+> * 	- Physical Size limit
+> * 	-laws of a particular country
+> * 	-pre-existing technology platforms
+> * 	-maintenence constraints 
+> * 	-user/operators capabilities and limitation
 	
 
 ##Characteristics of individual requirements
